@@ -1,0 +1,186 @@
+:root {
+  --color-bg: #ffffff;
+  --color-text: #1a1a1a;
+  --color-accent: #1e88e5;   /* Azul celeste */
+  --color-accent-dark: #1565c0;
+  --color-muted: #e0e0e0;
+  --font-main: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font-main);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* -------- Landing -------- */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  width: 160px;
+  max-width: 70%;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 30px;
+  letter-spacing: 0.5px;
+  color: var(--color-accent);
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+button {
+  padding: 12px 28px;
+  border: none;
+  background: var(--color-accent);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: var(--color-accent-dark);
+}
+
+/* -------- Vista Menú -------- */
+.menu-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.logo-small {
+  width: 45px;
+  height: auto;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--color-accent);
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 22px;
+  margin: 12px 0 18px;
+  font-weight: 500;
+  color: var(--color-accent);
+}
+
+.pdf-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.pdf-actions button,
+.download-btn {
+  padding: 10px 20px;
+  font-size: 15px;
+  border-radius: 25px;
+  border: none;
+  background: var(--color-accent);
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.pdf-actions button:hover,
+.download-btn:hover {
+  background: var(--color-accent-dark);
+}
+
+.pdf-wrapper {
+  background: var(--color-bg);
+  border: 1px solid var(--color-muted);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.pdf-frame {
+  width: 100%;
+  height: 75vh;
+  border: none;
+}
+
+/* -------- Responsive -------- */
+
+/* Tablets y móviles */
+@media (max-width: 768px) {
+  .title {
+    font-size: 22px;
+  }
+
+  button,
+  .pdf-actions button,
+  .download-btn {
+    width: 100%;
+    max-width: 260px;
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .pdf-frame {
+    height: 70vh; /* más bajo en pantallas chicas */
+  }
+}
+
+/* Teléfonos muy pequeños */
+@media (max-width: 480px) {
+  .logo {
+    width: 120px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .pdf-frame {
+    height: 65vh;
+  }
+}
